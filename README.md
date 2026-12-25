@@ -32,7 +32,7 @@ Touch controls, a launcher in the game's own look, achievements and cloud saves.
 | | |
 |:---:|:---:|
 | <img src="docs/media/01.jpg" alt="In the cave, with the touch controls"><br><sub>In the cave, with the touch controls</sub> | <img src="docs/media/02.jpg" alt="Main menu"><br><sub>Main menu</sub> |
-| <img src="docs/media/03.jpg" alt="Title"><br><sub>Title</sub> | <img src="docs/media/04.jpg" alt="The launcher"><br><sub>The launcher</sub> |
+| <img src="docs/media/03.jpg" alt="Title"><br><sub>Title</sub> | <img src="docs/media/04.jpg" alt="Player statistics"><br><sub>Player statistics</sub> |
 
 </div>
 
